@@ -383,3 +383,5 @@ a.research-switch-row:is(:hover, :focus-visible) .research-document-title { text
   .research-sidebar .research-switch { flex-shrink: 0; }
   .research-toc { min-height: 0; overflow: auto; }
 }
+
+.pic-continuations .research-continuation + .research-continuation { margin-block-start: -1rem; }
