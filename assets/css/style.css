@@ -385,3 +385,26 @@ a.research-switch-row:is(:hover, :focus-visible) .research-document-title { text
 }
 
 .pic-continuations .research-continuation + .research-continuation { margin-block-start: -1rem; }
+
+.post[data-publication-no="0012"] .editorial-page--p09-aside {
+  background-color: #181F1E;
+  border-color: #8CB9AE;
+  color: #E3E1DA;
+}
+.post[data-publication-no="0012"] .editorial-page--p09-aside > .editorial-visual {
+  width: min(100%, 28rem);
+  margin: .5rem auto 1.5rem;
+}
+.post[data-publication-no="0012"] .editorial-page--p09-aside > h2 {
+  color: #F1EEE7;
+}
+.post[data-publication-no="0012"] .editorial-page--p09-aside > h2::before {
+  display: block;
+  width: 2.5rem;
+  margin-block-end: 1rem;
+  border-block-start: 1px solid #8CB9AE;
+  content: "";
+}
+.post[data-publication-no="0012"] .editorial-page--p09-aside > .editorial-folio {
+  color: #A0AAA5;
+}
